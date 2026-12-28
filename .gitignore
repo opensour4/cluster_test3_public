@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+runs/
+*.pt
+*.npz
+!data/fixture.npz
+.env
+.DS_Store
+*.npy
+*.log
+*.workers/
+bundle_*.tar.gz
